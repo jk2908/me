@@ -1,5 +1,6 @@
 import { Announcer } from '@jk2908/solas/router'
-import { cxx, Style } from '@jk2908/cxx'
+import { cxx } from '@jk2908/cxx'
+import { Style } from '@jk2908/cxx/react'
 
 import './styles.css'
 import { Aside } from './ui/aside'
