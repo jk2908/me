@@ -1,4 +1,5 @@
 import type { Route } from '@jk2908/solas'
+import { Link } from '@jk2908/solas/router'
 
 import { Projects } from './ui/projects'
 
@@ -42,6 +43,10 @@ export default function Page() {
 			</article>
 
 			<article className="mt-8">
+				<p className="mb-4">
+					<Link href="/ppr">PPR test route</Link>
+				</p>
+
 				<h2 className="heading mb-4 semibold">Projects</h2>
 
 				<Projects />
