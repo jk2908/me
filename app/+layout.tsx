@@ -1,4 +1,5 @@
 import { Announcer } from '@jk2908/solas/router'
+import { nonce } from '@jk2908/solas/server'
 import { cxx } from '@jk2908/cxx'
 import { Style } from '@jk2908/cxx/react'
 
@@ -44,7 +45,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 					crossOrigin="anonymous"
 				/>
 
-				<Style {...styleProps} />
+				<Style {...styleProps} nonce={nonce()} />
 			</head>
 
 			<body>
