@@ -13,20 +13,25 @@ export default function Page() {
 				<h1 className="heading semibold">Jerome Kenway</h1>
 
 				<p className="mt-4">
-					Product oriented software engineer from London and as of 2025, based in
-					Brighton, UK.
+					Software Engineer from London and as of 2025, based in Brighton, UK.
 				</p>
 
 				<p className="mt-4">
-					By day, I work on products for clients across media, healthcare and SaaS. When
-					not doing that, I might be working on personal projects like{' '}
+					I build products for businesses across media, healthcare and SaaS at{' '}
+					<a
+						href="https://www.digitalmarmalade.co.uk"
+						target="_blank"
+						rel="noopener noreferrer">
+						Digital Marmalade
+					</a>
+					. When not doing that, I could be working on projects like{' '}
 					<a
 						href="https://github.com/jk2908/solas"
 						target="_blank"
 						rel="noopener noreferrer external">
 						Solas
 					</a>
-					, making illegible typefaces or out running.
+					, designing illegible typefaces or out running.
 				</p>
 
 				<p className="mt-4">
