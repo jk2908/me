@@ -12,19 +12,17 @@ export default function Page() {
 			<article>
 				<h1 className="heading semibold">Jerome Kenway</h1>
 
-				<p className="mt-4">
-					Software Engineer from London and as of 2025, based in Brighton, UK.
-				</p>
+				<p className="mt-4">Software engineer from London, now based in Brighton.</p>
 
 				<p className="mt-4">
 					I build products for businesses across media, healthcare and SaaS at{' '}
 					<a
 						href="https://www.digitalmarmalade.co.uk"
 						target="_blank"
-						rel="noopener noreferrer">
+						rel="noopener noreferrer external">
 						Digital Marmalade
 					</a>
-					. When not doing that, I could be working on projects like{' '}
+					. When not doing that, I might be working on{' '}
 					<a
 						href="https://github.com/jk2908/solas"
 						target="_blank"
@@ -37,7 +35,7 @@ export default function Page() {
 				<p className="mt-4">
 					Contact me via <a href="mailto:jeromekenway@gmail.com">email</a> or find me on{' '}
 					<a
-						href="https://www.github.com/j2908/"
+						href="https://www.github.com/jk2908/"
 						target="_blank"
 						rel="noopener noreferrer external">
 						GitHub
