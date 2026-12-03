@@ -30,7 +30,7 @@ const { styles } = cxx.extract.tag('Projects')`
   }
 
 	.item + .item {
-		border-block-start: 1px solid currentColor;
+		border-block-start: 1px solid #A3A3A3;
 		padding-block-start: var(--space-4x);
 	}
 
